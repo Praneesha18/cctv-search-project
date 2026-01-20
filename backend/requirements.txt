@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+torch
+opencv-python
+faiss-cpu
+pillow
+numpy
+git+https://github.com/openai/CLIP.git
